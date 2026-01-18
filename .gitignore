@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Data files (users add their own)
+Data/*.csv
+
+# Sensitive
+text.txt
+
+# IDE
+.vscode/
+.idea/

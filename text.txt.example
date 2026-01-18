@@ -1,0 +1,1 @@
+mongourl = mongodb+srv://username:password@cluster.mongodb.net/?appName=YourApp

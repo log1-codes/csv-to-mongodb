@@ -1,0 +1,8 @@
+services:
+  importer:
+    build: .
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./Data:/app/Data:ro
+      - ./text.txt:/app/text.txt:ro
